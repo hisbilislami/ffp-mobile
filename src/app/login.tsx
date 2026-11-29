@@ -1,3 +1,4 @@
+import { authClient } from "@/lib/auth-client";
 import { router } from "expo-router";
 import { useState } from "react";
 import { ActivityIndicator, Pressable, Text, TextInput } from "react-native";
@@ -6,43 +7,31 @@ import { Input } from "tamagui";
 
 type LoginResponse = {
   id: number;
-  username: string;
   email: string;
   accessToken: string;
   refreshToken: string;
 };
 
 export default function LoginPage() {
-  const [username, setUsername] = useState("emilys");
-  const [password, setPassword] = useState("emilyspass");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
-  const [user, setUser] = useState<LoginResponse | null>(null);
 
   async function handleLogin() {
     setError("");
     setIsLoading(true);
 
     try {
-      const response = await fetch("https://dummyjson.com/auth/login", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          username,
-          password,
-          expiresInMins: 30,
-        }),
+      const { error } = await authClient.signIn.email({
+        email,
+        password,
       });
 
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.message || "Login failed");
+      if (error) {
+        throw new Error(error.message);
       }
 
-      setUser(data);
       router.replace("/test");
     } catch (error) {
       setError(error instanceof Error ? error.message : "Something went wrong");
@@ -51,34 +40,17 @@ export default function LoginPage() {
     }
   }
 
-  if (user) {
-    return (
-      <SafeAreaView className="flex-1 items-center justify-center px-6">
-        <Text className="mb-2 text-2xl font-bold">
-          Welcome, {user.username}!
-        </Text>
-
-        <Text className="text-gray-600">{user.email}</Text>
-
-        <Text className="mt-6 text-center text-green-600">
-          Login successful
-        </Text>
-      </SafeAreaView>
-    );
-  }
-
   return (
     <SafeAreaView className="flex-1 justify-center px-6">
       <Text className="mb-2 text-3xl text-white font-bold">Welcome!</Text>
 
       <TextInput
         className="mb-4 rounded-xl border border-gray-300 px-4 py-3 text-base"
-        placeholder="Username"
+        placeholder="email"
         autoCapitalize="none"
-        value={username}
-        onChangeText={setUsername}
+        value={email}
+        onChangeText={setEmail}
       />
-      <Input size="$4" borderWidth={2} />
       <TextInput
         className="mb-4 rounded-xl border border-gray-300 px-4 py-3 text-base"
         placeholder="Password"
