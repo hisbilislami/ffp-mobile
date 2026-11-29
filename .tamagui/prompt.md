@@ -52,10 +52,10 @@ Both forms are allowed:
 
 ```tsx
 // string form
-<View background="background hover:background-hover dark:blue-500" p="4 sm:6 max-sm:2" />
+<View bg="background hover:background-hover dark:blue-500" p="4 sm:6 max-sm:2" />
 
 // object form
-<View background={{ default: 'background', hover: 'background-hover', dark: 'blue-500' }} p={{ default: '4', sm: '6', 'max-sm': '2' }} />
+<View bg={{ default: 'background', hover: 'background-hover', dark: 'blue-500' }} p={{ default: '4', sm: '6', 'max-sm': '2' }} />
 ```
 
 ## Shorthand Properties
@@ -63,9 +63,10 @@ Both forms are allowed:
 These shorthand properties are available for styling:
 
 - `b` → `bottom`
-- `bg` → `backgroundColor`
+- `bg` → `background`
 - `content` → `alignContent`
 - `grow` → `flexGrow`
+- `h` → `height`
 - `items` → `alignItems`
 - `justify` → `justifyContent`
 - `l` → `left`
@@ -94,400 +95,223 @@ These shorthand properties are available for styling:
 - `shrink` → `flexShrink`
 - `t` → `top`
 - `text` → `textAlign`
+- `w` → `width`
 - `z` → `zIndex`
 
 ## Themes
 
 - `dark`
-- `dark_Button`
-- `dark_Input`
-- `dark_Progress`
-- `dark_ProgressIndicator`
-- `dark_Slider`
-- `dark_SliderActive`
-- `dark_SliderThumb`
-- `dark_Switch`
-- `dark_SwitchThumb`
-- `dark_TextArea`
-- `dark_Tooltip`
 - `dark_accent`
+- `dark_accent_level2`
+- `dark_accent_level2_level2`
+- `dark_accent_level2_level3`
+- `dark_accent_level2_level4`
+- `dark_accent_level3`
+- `dark_accent_level4`
+- `dark_active`
+- `dark_active_level2`
+- `dark_active_level2_level2`
+- `dark_active_level2_level2_level2`
+- `dark_active_level2_level2_level3`
+- `dark_active_level2_level2_level4`
+- `dark_active_level2_level3`
+- `dark_active_level2_level4`
+- `dark_active_level3`
+- `dark_active_level3_level2`
+- `dark_active_level3_level3`
+- `dark_active_level3_level4`
+- `dark_active_level4`
 - `dark_black`
-- `dark_black_Button`
-- `dark_black_Input`
-- `dark_black_Progress`
-- `dark_black_ProgressIndicator`
-- `dark_black_Slider`
-- `dark_black_SliderActive`
-- `dark_black_SliderThumb`
-- `dark_black_Switch`
-- `dark_black_SwitchThumb`
-- `dark_black_TextArea`
-- `dark_black_Tooltip`
-- `dark_black_accent`
-- `dark_black_surface1`
-- `dark_black_surface2`
-- `dark_blue`
-- `dark_blue_Button`
-- `dark_blue_Input`
-- `dark_blue_Progress`
-- `dark_blue_ProgressIndicator`
-- `dark_blue_Slider`
-- `dark_blue_SliderActive`
-- `dark_blue_SliderThumb`
-- `dark_blue_Switch`
-- `dark_blue_SwitchThumb`
-- `dark_blue_TextArea`
-- `dark_blue_Tooltip`
-- `dark_blue_accent`
-- `dark_blue_surface1`
-- `dark_blue_surface2`
-- `dark_gray`
-- `dark_gray_Button`
-- `dark_gray_Input`
-- `dark_gray_Progress`
-- `dark_gray_ProgressIndicator`
-- `dark_gray_Slider`
-- `dark_gray_SliderActive`
-- `dark_gray_SliderThumb`
-- `dark_gray_Switch`
-- `dark_gray_SwitchThumb`
-- `dark_gray_TextArea`
-- `dark_gray_Tooltip`
-- `dark_gray_accent`
-- `dark_gray_surface1`
-- `dark_gray_surface2`
+- `dark_black_level2`
+- `dark_black_level2_level2`
+- `dark_black_level2_level2_level2`
+- `dark_black_level2_level2_level3`
+- `dark_black_level2_level2_level4`
+- `dark_black_level2_level3`
+- `dark_black_level2_level4`
+- `dark_black_level3`
+- `dark_black_level3_level2`
+- `dark_black_level3_level3`
+- `dark_black_level3_level4`
+- `dark_black_level4`
+- `dark_brand`
+- `dark_brand_level2`
+- `dark_brand_level2_level2`
+- `dark_brand_level2_level2_level2`
+- `dark_brand_level2_level2_level3`
+- `dark_brand_level2_level2_level4`
+- `dark_brand_level2_level3`
+- `dark_brand_level2_level4`
+- `dark_brand_level3`
+- `dark_brand_level3_level2`
+- `dark_brand_level3_level3`
+- `dark_brand_level3_level4`
+- `dark_brand_level4`
 - `dark_green`
-- `dark_green_Button`
-- `dark_green_Input`
-- `dark_green_Progress`
-- `dark_green_ProgressIndicator`
-- `dark_green_Slider`
-- `dark_green_SliderActive`
-- `dark_green_SliderThumb`
-- `dark_green_Switch`
-- `dark_green_SwitchThumb`
-- `dark_green_TextArea`
-- `dark_green_Tooltip`
-- `dark_green_accent`
-- `dark_green_surface1`
-- `dark_green_surface2`
-- `dark_neutral`
-- `dark_neutral_Button`
-- `dark_neutral_Input`
-- `dark_neutral_Progress`
-- `dark_neutral_ProgressIndicator`
-- `dark_neutral_Slider`
-- `dark_neutral_SliderActive`
-- `dark_neutral_SliderThumb`
-- `dark_neutral_Switch`
-- `dark_neutral_SwitchThumb`
-- `dark_neutral_TextArea`
-- `dark_neutral_Tooltip`
-- `dark_neutral_accent`
-- `dark_neutral_surface1`
-- `dark_neutral_surface2`
-- `dark_orange`
-- `dark_orange_Button`
-- `dark_orange_Input`
-- `dark_orange_Progress`
-- `dark_orange_ProgressIndicator`
-- `dark_orange_Slider`
-- `dark_orange_SliderActive`
-- `dark_orange_SliderThumb`
-- `dark_orange_Switch`
-- `dark_orange_SwitchThumb`
-- `dark_orange_TextArea`
-- `dark_orange_Tooltip`
-- `dark_orange_accent`
-- `dark_orange_surface1`
-- `dark_orange_surface2`
-- `dark_pink`
-- `dark_pink_Button`
-- `dark_pink_Input`
-- `dark_pink_Progress`
-- `dark_pink_ProgressIndicator`
-- `dark_pink_Slider`
-- `dark_pink_SliderActive`
-- `dark_pink_SliderThumb`
-- `dark_pink_Switch`
-- `dark_pink_SwitchThumb`
-- `dark_pink_TextArea`
-- `dark_pink_Tooltip`
-- `dark_pink_accent`
-- `dark_pink_surface1`
-- `dark_pink_surface2`
-- `dark_purple`
-- `dark_purple_Button`
-- `dark_purple_Input`
-- `dark_purple_Progress`
-- `dark_purple_ProgressIndicator`
-- `dark_purple_Slider`
-- `dark_purple_SliderActive`
-- `dark_purple_SliderThumb`
-- `dark_purple_Switch`
-- `dark_purple_SwitchThumb`
-- `dark_purple_TextArea`
-- `dark_purple_Tooltip`
-- `dark_purple_accent`
-- `dark_purple_surface1`
-- `dark_purple_surface2`
+- `dark_green_level2`
+- `dark_green_level2_level2`
+- `dark_green_level2_level3`
+- `dark_green_level2_level4`
+- `dark_green_level3`
+- `dark_green_level4`
+- `dark_inverse`
+- `dark_inverse_level2`
+- `dark_inverse_level2_level2`
+- `dark_inverse_level2_level2_level2`
+- `dark_inverse_level2_level2_level3`
+- `dark_inverse_level2_level2_level4`
+- `dark_inverse_level2_level3`
+- `dark_inverse_level2_level4`
+- `dark_inverse_level3`
+- `dark_inverse_level3_level2`
+- `dark_inverse_level3_level3`
+- `dark_inverse_level3_level4`
+- `dark_inverse_level4`
+- `dark_level2`
+- `dark_level2_level2`
+- `dark_level2_level2_level2`
+- `dark_level2_level2_level3`
+- `dark_level2_level2_level4`
+- `dark_level2_level3`
+- `dark_level2_level4`
+- `dark_level3`
+- `dark_level3_level2`
+- `dark_level3_level3`
+- `dark_level3_level4`
+- `dark_level4`
 - `dark_red`
-- `dark_red_Button`
-- `dark_red_Input`
-- `dark_red_Progress`
-- `dark_red_ProgressIndicator`
-- `dark_red_Slider`
-- `dark_red_SliderActive`
-- `dark_red_SliderThumb`
-- `dark_red_Switch`
-- `dark_red_SwitchThumb`
-- `dark_red_TextArea`
-- `dark_red_Tooltip`
-- `dark_red_accent`
-- `dark_red_surface1`
-- `dark_red_surface2`
-- `dark_surface1`
-- `dark_surface2`
-- `dark_teal`
-- `dark_teal_Button`
-- `dark_teal_Input`
-- `dark_teal_Progress`
-- `dark_teal_ProgressIndicator`
-- `dark_teal_Slider`
-- `dark_teal_SliderActive`
-- `dark_teal_SliderThumb`
-- `dark_teal_Switch`
-- `dark_teal_SwitchThumb`
-- `dark_teal_TextArea`
-- `dark_teal_Tooltip`
-- `dark_teal_accent`
-- `dark_teal_surface1`
-- `dark_teal_surface2`
+- `dark_red_level2`
+- `dark_red_level2_level2`
+- `dark_red_level2_level3`
+- `dark_red_level2_level4`
+- `dark_red_level3`
+- `dark_red_level4`
 - `dark_white`
-- `dark_white_Button`
-- `dark_white_Input`
-- `dark_white_Progress`
-- `dark_white_ProgressIndicator`
-- `dark_white_Slider`
-- `dark_white_SliderActive`
-- `dark_white_SliderThumb`
-- `dark_white_Switch`
-- `dark_white_SwitchThumb`
-- `dark_white_TextArea`
-- `dark_white_Tooltip`
-- `dark_white_accent`
-- `dark_white_surface1`
-- `dark_white_surface2`
+- `dark_white_level2`
+- `dark_white_level2_level2`
+- `dark_white_level2_level2_level2`
+- `dark_white_level2_level2_level3`
+- `dark_white_level2_level2_level4`
+- `dark_white_level2_level3`
+- `dark_white_level2_level4`
+- `dark_white_level3`
+- `dark_white_level3_level2`
+- `dark_white_level3_level3`
+- `dark_white_level3_level4`
+- `dark_white_level4`
 - `dark_yellow`
-- `dark_yellow_Button`
-- `dark_yellow_Input`
-- `dark_yellow_Progress`
-- `dark_yellow_ProgressIndicator`
-- `dark_yellow_Slider`
-- `dark_yellow_SliderActive`
-- `dark_yellow_SliderThumb`
-- `dark_yellow_Switch`
-- `dark_yellow_SwitchThumb`
-- `dark_yellow_TextArea`
-- `dark_yellow_Tooltip`
-- `dark_yellow_accent`
-- `dark_yellow_surface1`
-- `dark_yellow_surface2`
+- `dark_yellow_level2`
+- `dark_yellow_level2_level2`
+- `dark_yellow_level2_level3`
+- `dark_yellow_level2_level4`
+- `dark_yellow_level3`
+- `dark_yellow_level4`
 - `light`
-- `light_Button`
-- `light_Input`
-- `light_Progress`
-- `light_ProgressIndicator`
-- `light_Slider`
-- `light_SliderActive`
-- `light_SliderThumb`
-- `light_Switch`
-- `light_SwitchThumb`
-- `light_TextArea`
-- `light_Tooltip`
 - `light_accent`
+- `light_accent_level2`
+- `light_accent_level2_level2`
+- `light_accent_level2_level3`
+- `light_accent_level2_level4`
+- `light_accent_level3`
+- `light_accent_level4`
+- `light_active`
+- `light_active_level2`
+- `light_active_level2_level2`
+- `light_active_level2_level2_level2`
+- `light_active_level2_level2_level3`
+- `light_active_level2_level2_level4`
+- `light_active_level2_level3`
+- `light_active_level2_level4`
+- `light_active_level3`
+- `light_active_level3_level2`
+- `light_active_level3_level3`
+- `light_active_level3_level4`
+- `light_active_level4`
 - `light_black`
-- `light_black_Button`
-- `light_black_Input`
-- `light_black_Progress`
-- `light_black_ProgressIndicator`
-- `light_black_Slider`
-- `light_black_SliderActive`
-- `light_black_SliderThumb`
-- `light_black_Switch`
-- `light_black_SwitchThumb`
-- `light_black_TextArea`
-- `light_black_Tooltip`
-- `light_black_accent`
-- `light_black_surface1`
-- `light_black_surface2`
-- `light_blue`
-- `light_blue_Button`
-- `light_blue_Input`
-- `light_blue_Progress`
-- `light_blue_ProgressIndicator`
-- `light_blue_Slider`
-- `light_blue_SliderActive`
-- `light_blue_SliderThumb`
-- `light_blue_Switch`
-- `light_blue_SwitchThumb`
-- `light_blue_TextArea`
-- `light_blue_Tooltip`
-- `light_blue_accent`
-- `light_blue_surface1`
-- `light_blue_surface2`
-- `light_gray`
-- `light_gray_Button`
-- `light_gray_Input`
-- `light_gray_Progress`
-- `light_gray_ProgressIndicator`
-- `light_gray_Slider`
-- `light_gray_SliderActive`
-- `light_gray_SliderThumb`
-- `light_gray_Switch`
-- `light_gray_SwitchThumb`
-- `light_gray_TextArea`
-- `light_gray_Tooltip`
-- `light_gray_accent`
-- `light_gray_surface1`
-- `light_gray_surface2`
+- `light_black_level2`
+- `light_black_level2_level2`
+- `light_black_level2_level2_level2`
+- `light_black_level2_level2_level3`
+- `light_black_level2_level2_level4`
+- `light_black_level2_level3`
+- `light_black_level2_level4`
+- `light_black_level3`
+- `light_black_level3_level2`
+- `light_black_level3_level3`
+- `light_black_level3_level4`
+- `light_black_level4`
+- `light_brand`
+- `light_brand_level2`
+- `light_brand_level2_level2`
+- `light_brand_level2_level2_level2`
+- `light_brand_level2_level2_level3`
+- `light_brand_level2_level2_level4`
+- `light_brand_level2_level3`
+- `light_brand_level2_level4`
+- `light_brand_level3`
+- `light_brand_level3_level2`
+- `light_brand_level3_level3`
+- `light_brand_level3_level4`
+- `light_brand_level4`
 - `light_green`
-- `light_green_Button`
-- `light_green_Input`
-- `light_green_Progress`
-- `light_green_ProgressIndicator`
-- `light_green_Slider`
-- `light_green_SliderActive`
-- `light_green_SliderThumb`
-- `light_green_Switch`
-- `light_green_SwitchThumb`
-- `light_green_TextArea`
-- `light_green_Tooltip`
-- `light_green_accent`
-- `light_green_surface1`
-- `light_green_surface2`
-- `light_neutral`
-- `light_neutral_Button`
-- `light_neutral_Input`
-- `light_neutral_Progress`
-- `light_neutral_ProgressIndicator`
-- `light_neutral_Slider`
-- `light_neutral_SliderActive`
-- `light_neutral_SliderThumb`
-- `light_neutral_Switch`
-- `light_neutral_SwitchThumb`
-- `light_neutral_TextArea`
-- `light_neutral_Tooltip`
-- `light_neutral_accent`
-- `light_neutral_surface1`
-- `light_neutral_surface2`
-- `light_orange`
-- `light_orange_Button`
-- `light_orange_Input`
-- `light_orange_Progress`
-- `light_orange_ProgressIndicator`
-- `light_orange_Slider`
-- `light_orange_SliderActive`
-- `light_orange_SliderThumb`
-- `light_orange_Switch`
-- `light_orange_SwitchThumb`
-- `light_orange_TextArea`
-- `light_orange_Tooltip`
-- `light_orange_accent`
-- `light_orange_surface1`
-- `light_orange_surface2`
-- `light_pink`
-- `light_pink_Button`
-- `light_pink_Input`
-- `light_pink_Progress`
-- `light_pink_ProgressIndicator`
-- `light_pink_Slider`
-- `light_pink_SliderActive`
-- `light_pink_SliderThumb`
-- `light_pink_Switch`
-- `light_pink_SwitchThumb`
-- `light_pink_TextArea`
-- `light_pink_Tooltip`
-- `light_pink_accent`
-- `light_pink_surface1`
-- `light_pink_surface2`
-- `light_purple`
-- `light_purple_Button`
-- `light_purple_Input`
-- `light_purple_Progress`
-- `light_purple_ProgressIndicator`
-- `light_purple_Slider`
-- `light_purple_SliderActive`
-- `light_purple_SliderThumb`
-- `light_purple_Switch`
-- `light_purple_SwitchThumb`
-- `light_purple_TextArea`
-- `light_purple_Tooltip`
-- `light_purple_accent`
-- `light_purple_surface1`
-- `light_purple_surface2`
+- `light_green_level2`
+- `light_green_level2_level2`
+- `light_green_level2_level3`
+- `light_green_level2_level4`
+- `light_green_level3`
+- `light_green_level4`
+- `light_inverse`
+- `light_inverse_level2`
+- `light_inverse_level2_level2`
+- `light_inverse_level2_level2_level2`
+- `light_inverse_level2_level2_level3`
+- `light_inverse_level2_level2_level4`
+- `light_inverse_level2_level3`
+- `light_inverse_level2_level4`
+- `light_inverse_level3`
+- `light_inverse_level3_level2`
+- `light_inverse_level3_level3`
+- `light_inverse_level3_level4`
+- `light_inverse_level4`
+- `light_level2`
+- `light_level2_level2`
+- `light_level2_level2_level2`
+- `light_level2_level2_level3`
+- `light_level2_level2_level4`
+- `light_level2_level3`
+- `light_level2_level4`
+- `light_level3`
+- `light_level3_level2`
+- `light_level3_level3`
+- `light_level3_level4`
+- `light_level4`
 - `light_red`
-- `light_red_Button`
-- `light_red_Input`
-- `light_red_Progress`
-- `light_red_ProgressIndicator`
-- `light_red_Slider`
-- `light_red_SliderActive`
-- `light_red_SliderThumb`
-- `light_red_Switch`
-- `light_red_SwitchThumb`
-- `light_red_TextArea`
-- `light_red_Tooltip`
-- `light_red_accent`
-- `light_red_surface1`
-- `light_red_surface2`
-- `light_surface1`
-- `light_surface2`
-- `light_teal`
-- `light_teal_Button`
-- `light_teal_Input`
-- `light_teal_Progress`
-- `light_teal_ProgressIndicator`
-- `light_teal_Slider`
-- `light_teal_SliderActive`
-- `light_teal_SliderThumb`
-- `light_teal_Switch`
-- `light_teal_SwitchThumb`
-- `light_teal_TextArea`
-- `light_teal_Tooltip`
-- `light_teal_accent`
-- `light_teal_surface1`
-- `light_teal_surface2`
+- `light_red_level2`
+- `light_red_level2_level2`
+- `light_red_level2_level3`
+- `light_red_level2_level4`
+- `light_red_level3`
+- `light_red_level4`
 - `light_white`
-- `light_white_Button`
-- `light_white_Input`
-- `light_white_Progress`
-- `light_white_ProgressIndicator`
-- `light_white_Slider`
-- `light_white_SliderActive`
-- `light_white_SliderThumb`
-- `light_white_Switch`
-- `light_white_SwitchThumb`
-- `light_white_TextArea`
-- `light_white_Tooltip`
-- `light_white_accent`
-- `light_white_surface1`
-- `light_white_surface2`
+- `light_white_level2`
+- `light_white_level2_level2`
+- `light_white_level2_level2_level2`
+- `light_white_level2_level2_level3`
+- `light_white_level2_level2_level4`
+- `light_white_level2_level3`
+- `light_white_level2_level4`
+- `light_white_level3`
+- `light_white_level3_level2`
+- `light_white_level3_level3`
+- `light_white_level3_level4`
+- `light_white_level4`
 - `light_yellow`
-- `light_yellow_Button`
-- `light_yellow_Input`
-- `light_yellow_Progress`
-- `light_yellow_ProgressIndicator`
-- `light_yellow_Slider`
-- `light_yellow_SliderActive`
-- `light_yellow_SliderThumb`
-- `light_yellow_Switch`
-- `light_yellow_SwitchThumb`
-- `light_yellow_TextArea`
-- `light_yellow_Tooltip`
-- `light_yellow_accent`
-- `light_yellow_surface1`
-- `light_yellow_surface2`
+- `light_yellow_level2`
+- `light_yellow_level2_level2`
+- `light_yellow_level2_level3`
+- `light_yellow_level2_level4`
+- `light_yellow_level3`
+- `light_yellow_level4`
 
 Theme names above are exact configured names. Nested themes resolve relative to their parent. Use an explicit theme boundary in a component skin.
 
@@ -505,10 +329,10 @@ Components access theme values by their bare names:
 
 ```tsx
 // string form
-<View background="background hover:background-hover" color="color" />
+<View bg="background hover:background-hover" color="color" />
 
 // object form
-<View background={{ default: 'background', hover: 'background-hover' }} color={{ default: 'color' }} />
+<View bg={{ default: 'background', hover: 'background-hover' }} color={{ default: 'color' }} />
 ```
 
 **Special props:**
@@ -520,100 +344,136 @@ Tokens are design system values referenced by their bare names.
 
 ### Space Tokens
 
-- `-20`: -186
-- `-19`: -172
-- `-18`: -158
-- `-17`: -144
-- `-16`: -144
-- `-15`: -130
-- `-14`: -116
-- `-13`: -102
-- `-12`: -88
-- `-11`: -74
-- `-10`: -60
-- `-9`: -53
-- `-8`: -46
-- `-7`: -39
-- `-6`: -32
-- `-5`: -24
-- `-4`: -18
-- `-4-5`: -21
-- `-3`: -13
-- `-3-5`: -16
-- `-2`: -7
+- `-96`: -384
+- `-80`: -320
+- `-72`: -288
+- `-64`: -256
+- `-60`: -240
+- `-56`: -224
+- `-52`: -208
+- `-48`: -192
+- `-44`: -176
+- `-40`: -160
+- `-36`: -144
+- `-32`: -128
+- `-28`: -112
+- `-24`: -96
+- `-20`: -80
+- `-16`: -64
+- `-14`: -56
+- `-12`: -48
+- `-11`: -44
+- `-10`: -40
+- `-9`: -36
+- `-8`: -32
+- `-7`: -28
+- `-6`: -24
+- `-5`: -20
+- `-4`: -16
+- `-3.5`: -14
+- `-3`: -12
+- `-3-5`: -14
+- `-2.5`: -10
+- `-2`: -8
 - `-2-5`: -10
-- `-1`: -2
-- `-1-5`: -4
+- `-1.5`: -6
+- `-1`: -4
+- `-1-5`: -6
+- `-0.5`: -2
+- `-0-5`: -2
+- `-px`: -1
 - `0`: 0
-- `0-25`: 0.5
-- `0-5`: 1
-- `0-75`: 1.5
-- `-0-25`: -0.5
-- `-0-5`: -1
-- `-0-75`: -1.5
-- `1`: 2
-- `1-5`: 4
-- `2`: 7
+- `0-5`: 2
+- `0.5`: 2
+- `1`: 4
+- `1-5`: 6
+- `1.5`: 6
+- `2`: 8
 - `2-5`: 10
-- `3`: 13
-- `3-5`: 16
-- `4`: 18
-- `4-5`: 21
-- `5`: 24
-- `6`: 32
-- `7`: 39
-- `8`: 46
-- `9`: 53
-- `10`: 60
-- `11`: 74
-- `12`: 88
-- `13`: 102
-- `14`: 116
-- `15`: 130
-- `16`: 144
-- `17`: 144
-- `18`: 158
-- `19`: 172
-- `20`: 186
+- `2.5`: 10
+- `3`: 12
+- `3-5`: 14
+- `3.5`: 14
+- `4`: 16
+- `5`: 20
+- `6`: 24
+- `7`: 28
+- `8`: 32
+- `9`: 36
+- `10`: 40
+- `11`: 44
+- `12`: 48
+- `14`: 56
+- `16`: 64
+- `20`: 80
+- `24`: 96
+- `28`: 112
+- `32`: 128
+- `36`: 144
+- `40`: 160
+- `44`: 176
+- `48`: 192
+- `52`: 208
+- `56`: 224
+- `60`: 240
+- `64`: 256
+- `72`: 288
+- `80`: 320
+- `96`: 384
+- `px`: 1
 
 ### Size Tokens
 
 - `0`: 0
-- `0-25`: 2
-- `0-5`: 4
-- `0-75`: 8
-- `1`: 20
-- `1-5`: 24
-- `2`: 28
-- `2-5`: 32
-- `3`: 36
-- `3-5`: 40
-- `4`: 44
-- `4-5`: 48
-- `5`: 52
-- `6`: 64
-- `7`: 74
-- `8`: 84
-- `9`: 94
-- `10`: 104
-- `11`: 124
-- `12`: 144
-- `13`: 164
-- `14`: 184
-- `15`: 204
-- `16`: 224
-- `17`: 224
-- `18`: 244
-- `19`: 264
-- `20`: 284
+- `0-5`: 2
+- `0.5`: 2
+- `1`: 4
+- `1-5`: 6
+- `1.5`: 6
+- `2`: 8
+- `2-5`: 10
+- `2.5`: 10
+- `3`: 12
+- `3-5`: 14
+- `3.5`: 14
+- `4`: 16
+- `5`: 20
+- `6`: 24
+- `7`: 28
+- `8`: 32
+- `9`: 36
+- `10`: 40
+- `11`: 44
+- `12`: 48
+- `14`: 56
+- `16`: 64
+- `20`: 80
+- `24`: 96
+- `28`: 112
+- `32`: 128
+- `36`: 144
+- `40`: 160
+- `44`: 176
+- `48`: 192
+- `52`: 208
+- `56`: 224
+- `60`: 240
+- `64`: 256
+- `72`: 288
+- `80`: 320
+- `96`: 384
+- `px`: 1
 
 ### Radius Tokens
 
 - `0`: 0
 - `1`: 3
 - `2`: 5
+- `2xl`: 16
 - `3`: 7
+- `3xl`: 24
 - `4`: 9
+- `4xl`: 32
 - `5`: 10
 - `6`: 16
 - `7`: 19
@@ -622,15 +482,21 @@ Tokens are design system values referenced by their bare names.
 - `10`: 34
 - `11`: 42
 - `12`: 50
+- `full`: 9999
+- `lg`: 8
+- `md`: 6
+- `sm`: 4
+- `xl`: 12
+- `xs`: 2
 
-### Z-Index Tokens
+### Color Tokens
 
-- `0`: 0
-- `1`: 100
-- `2`: 200
-- `3`: 300
-- `4`: 400
-- `5`: 500
+**Tailwind Palettes (`<name>-<50..950>`):** amber, blue, brand, cyan, emerald, fuchsia, gray, green, indigo, lime, mauve, mist, neutral, olive, orange, pink, purple, red, rose, sky, slate, stone, taupe, teal, violet, yellow, zinc
+
+**Named Colors:**
+
+- `black`: #000000
+- `white`: #ffffff
 
 ### Token Usage
 
@@ -638,13 +504,13 @@ Tokens can be used in component props by their bare names:
 
 ```tsx
 // String form
-<View p="4 sm:6" width="10 sm:12" background="background" />
+<View p="4 sm:6" w="10 sm:12" bg="blue-100" />
 
 // Object form
-<View p={{ default: '4', sm: '6' }} width={{ default: '10', sm: '12' }} background={{ default: 'background' }} />
+<View p={{ default: '4', sm: '6' }} w={{ default: '10', sm: '12' }} bg={{ default: 'blue-100' }} />
 
 // Space and radius tokens
-<View gap="2" m="3" height="6" rounded="0" />
+<View gap="2" m="3" h="6" rounded="md" />
 ```
 
 ## Media Queries
@@ -689,8 +555,8 @@ Media queries can be used as style props or with the `useMedia` hook:
 
 ```tsx
 // String form and object form
-<View width="100% md:50%" />
-<View width={{ default: '100%', 'md': '50%' }} />
+<View w="100% md:50%" />
+<View w={{ default: '100%', 'md': '50%' }} />
 
 // Using the useMedia hook
 const media = useMedia()
