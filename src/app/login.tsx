@@ -1,9 +1,9 @@
 import { authClient } from "@/lib/auth-client";
-import { router } from "expo-router";
+import { useRouter } from "expo-router";
 import { useState } from "react";
 import { ActivityIndicator, Pressable, Text, TextInput } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Input } from "tamagui";
+import { YGroup } from "tamagui";
 
 type LoginResponse = {
   id: number;
@@ -17,6 +17,8 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
+
+  const router = useRouter();
 
   async function handleLogin() {
     setError("");
@@ -61,17 +63,27 @@ export default function LoginPage() {
 
       {error ? <Text className="mb-4 text-red-500">{error}</Text> : null}
 
-      <Pressable
-        className="items-center rounded-xl bg-blue-600 py-4 active:bg-blue-700"
-        onPress={handleLogin}
-        disabled={isLoading}
-      >
-        {isLoading ? (
-          <ActivityIndicator color={"white"} />
-        ) : (
-          <Text className="font-bold text-white">Login</Text>
-        )}
-      </Pressable>
+      <YGroup verticalAlign={"middle"} gap={2}>
+        <Pressable
+          className="items-center rounded-xl bg-blue-600 py-4 active:bg-blue-700"
+          onPress={handleLogin}
+          disabled={isLoading}
+        >
+          {isLoading ? (
+            <ActivityIndicator color={"white"} />
+          ) : (
+            <Text className="font-bold text-white">Login</Text>
+          )}
+        </Pressable>
+        <Pressable
+          className="items-center rounded-xl bg-green-600 py-4 active:bg-green-700"
+          onPress={() => {
+            router.navigate("/sign-up");
+          }}
+        >
+          <Text className="font-bold text-white">Sign Up</Text>
+        </Pressable>
+      </YGroup>
     </SafeAreaView>
   );
 }

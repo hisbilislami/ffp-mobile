@@ -18,6 +18,7 @@
     "@tamagui/config": "^2.7.7",
     "@tamagui/core": "^2.7.7",
     "@tamagui/form": "^2.7.7",
+    "@tamagui/group": "^3.3.3",
     "better-auth": "1.7.18",
     "expo": "^58.1.0",
     "expo-constants": "^58.0.16",

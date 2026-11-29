@@ -1,0 +1,149 @@
+{
+  "files": [
+    {
+      "file": "src/app/_layout.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/app/index.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/app/login.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/app/sign-up.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/app/test.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/animated-icon.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/animated-icon.web.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/external-link.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/hint-row.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/themed-text.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/themed-view.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/ui/collapsible.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/components/web-badge.tsx",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/constants/theme.ts",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/hooks/use-color-scheme.ts",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/hooks/use-color-scheme.web.ts",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/hooks/use-theme.ts",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    },
+    {
+      "file": "src/lib/auth-client.ts",
+      "sites": [],
+      "functionalVariants": [],
+      "sheetFrames": [],
+      "transitions": []
+    }
+  ],
+  "summary": {
+    "sites": 0,
+    "clean": 0,
+    "needsRelocation": 0,
+    "unknownHost": 0,
+    "ineligible": 0,
+    "flagged": 0,
+    "warnings": 0,
+    "waiting": 0,
+    "ignoredFiles": 0,
+    "functionalVariantSites": 0,
+    "functionalVariantConverted": 0,
+    "functionalVariantFlagged": 0,
+    "functionalVariantFlags": {},
+    "sheetFrames": 0,
+    "sheetFramesFlagged": 0,
+    "transitions": 0,
+    "transitionsFlagged": 0
+  }
+}
