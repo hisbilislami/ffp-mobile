@@ -1,11 +1,13 @@
-import { Text, View } from "react-native";
+import { Button, YStack, Text, Group } from "tamagui";
 
 export default function App() {
   return (
-    <View className="flex-1 items-center justify-center bg-white">
-      <Text className="text-xl font-bold text-blue-500">
-        Welcome to Nativewind!
+    <Group>
+      <Text fontSize="8" fontWeight="bold">
+        Welcome to Tamagui!
       </Text>
-    </View>
+
+      <Button theme="blue">Test Tamagui</Button>
+    </Group>
   );
 }
